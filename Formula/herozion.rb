@@ -5,22 +5,22 @@
 class Herozion < Formula
   desc "Security audit and performance analysis CLI tool for developers"
   homepage "https://herozion.io"
-  version "2.0.19"
+  version "2.0.21"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Herozion/scanner-releases/releases/download/v2.0.19/herozion-macos-amd64.tar.gz"
-      sha256 "b74743df87d166b90245833dad35179651e4ad56db5b9fc1f65a6a539b6f2c98"
+      url "https://github.com/Herozion/scanner-releases/releases/download/v2.0.21/herozion-macos-amd64.tar.gz"
+      sha256 "8ab4d4224ada2f4984971e8635ed0fd476891abc8b4bedcb25dde4d08eae7774"
     else
-      url "https://github.com/Herozion/scanner-releases/releases/download/v2.0.19/herozion-macos-arm64.tar.gz"
-      sha256 "7b019d734c5e5581c10c757fea559e2b759378e993eac829125e1ea0fb457aea"
+      url "https://github.com/Herozion/scanner-releases/releases/download/v2.0.21/herozion-macos-arm64.tar.gz"
+      sha256 "2d89548f7f7358a111491861c58e6acef73ee6e76ab8822ba6a806291df0fc98"
     end
   end
 
   on_linux do
-    url "https://github.com/Herozion/scanner-releases/releases/download/v2.0.19/herozion-linux-amd64"
-    sha256 "53779092e01cbe8352a8ff7e07f04dacc9cc9cacc9f0f867f88c1c6269b965f3"
+    url "https://github.com/Herozion/scanner-releases/releases/download/v2.0.21/herozion-linux-amd64"
+    sha256 "2ede59798a52f352c52f004a08b9c9c702b89840b690d709219bbf23b4d88630"
   end
 
   def install
